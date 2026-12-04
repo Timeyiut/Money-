@@ -22,6 +22,14 @@ Conditions (identical definitions to backtest_momentum_screen.py):
   5. 股價盤中創5日新高           today's high is the max of the last 5 days
   6. 5日均量大於1000張           mean(volume[-5:]) > 1,000,000 shares
 
+Also computes classic pivot points (P/R1/R2/S1/S2) from the most recent
+completed trading day's high/low/close. This is the standard textbook
+formula applied to real historical OHLC -- it is a reference level for
+the next session, not a prediction that price will stop there. The user
+asked for "支撐/壓力" (support/resistance) derived from historical price;
+this is the factual-arithmetic version of that, same spirit as the 6
+conditions above -- numbers laid out, no "this will hold" claim attached.
+
 Reuses the exact fetch/parse code from backtest_momentum_screen.py so the
 live numbers are computed the same way the historical backtest was.
 
@@ -34,6 +42,26 @@ import sys
 from datetime import date
 
 from backtest_momentum_screen import WATCHLIST, SHARES_PER_LOT, fetch_history
+
+
+def pivot_points(history: list[dict]) -> dict:
+    """Classic pivot-point formula from the most recent completed trading
+    day's high/low/close. A reference level for the next session, computed
+    purely from past price -- not a forecast of where price will go."""
+    last = history[-1]
+    h, l, c = last["high"], last["low"], last["close"]
+    p = (h + l + c) / 3
+    return {
+        "basis_date": last["date"],
+        "basis_high": round(h, 2),
+        "basis_low": round(l, 2),
+        "basis_close": round(c, 2),
+        "pivot": round(p, 2),
+        "r1": round(2 * p - l, 2),
+        "r2": round(p + (h - l), 2),
+        "s1": round(2 * p - h, 2),
+        "s2": round(p - (h - l), 2),
+    }
 
 
 def status_for_stock(code: str, name: str, history: list[dict]) -> dict:
@@ -56,6 +84,7 @@ def status_for_stock(code: str, name: str, history: list[dict]) -> dict:
         "name": name,
         "last_date": history[-1]["date"],
         "close": round(closes[i], 2),
+        "pivot_points": pivot_points(history),
         "conditions": {
             "above_month_line": {"met": closes[i] > month_line, "close": round(closes[i], 2), "month_line": round(month_line, 2)},
             "return_10d_over_5pct": {"met": ret_10d is not None and ret_10d > 5, "return_10d_pct": round(ret_10d, 2) if ret_10d is not None else None},
@@ -90,6 +119,10 @@ def main() -> int:
             "純粹顯示每檔股票目前每個條件是否成立的事實，刻意不排序、不計分、不標記「符合幾項」，"
             "也不是買進/觀察建議。歷史上符合全部6項之後的走勢統計見 data/backtest_momentum_screen.json，"
             "但過去統計不代表現在符合就會重演。"
+        ),
+        "pivot_points_disclaimer": (
+            "樞紐點（pivot/R1/R2/S1/S2）是用最近一個完整交易日的高低收盤價，依傳統公式算出下一交易日的"
+            "參考價位，純粹是對歷史價格做算術，不是預測股價會在哪裡止跌或止漲，也不是買賣建議。"
         ),
         "stocks": results,
     }
