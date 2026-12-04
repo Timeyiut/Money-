@@ -487,6 +487,16 @@ footer{font-size:10.5px;color:var(--muted);line-height:1.7;padding:14px 4px 0;te
   </details>
 
   <details class="sec">
+    <summary class="sec-title">資安股條件現況・純事實陳列，非選股名單</summary>
+    <div class="card">
+      <div class="hint" style="margin:0 0 12px">
+      另一份觀察名單：11檔公開新聞／券商報導中被稱為「資安概念股」的公司，跟上面9檔光通訊名單同一套6個機械式條件定義，顯示「現在」是否成立。這份名單本身整理自多篇不同時間點的媒體報導，不是官方分類，列進來不代表推薦買進；刻意不排序、不計分、不標記「符合幾項」，也不是買進或觀察建議。方法在 <code>tools/screen_conditions_status_security.py</code>。
+      </div>
+      <div id="screenStatusSecurityBox"><div class="skel"><div class="skel-bar"></div><div class="skel-bar"></div><div class="skel-bar"></div><div class="skel-bar"></div></div></div>
+    </div>
+  </details>
+
+  <details class="sec">
     <summary class="sec-title">動能突破條件回測（放大到市值前50大）・歷史事實，不是名單</summary>
     <div class="card">
       <div class="hint" style="margin:0 0 12px">
@@ -1343,9 +1353,9 @@ async function loadBacktestMomentumTop50(){
   }
 }
 
-async function loadScreenStatus(){
+async function loadScreenStatusGeneric(boxId, url, workflowName){
   try{
-    const res = await fetch('./data/momentum_screen_status.json', {cache:'no-store'});
+    const res = await fetch(url, {cache:'no-store'});
     if(!res.ok) throw new Error('no data yet');
     const data = await res.json();
     const keys = ['above_month_line','return_10d_over_5pct','amplitude_over_3pct','volume_5d_high','high_5d_high','avg_volume_5d_over_1000_lots'];
@@ -1356,15 +1366,35 @@ async function loadScreenStatus(){
       ? `<tr><td>${s.name}</td><td colspan="${keys.length+1}" class="hint">${s.error}</td></tr>`
       : `<tr><td>${s.name}<div class="hint" style="margin:0">${s.close}／${s.last_date}</div></td>${keys.map(k=>`<td class="num">${mark(s.conditions[k].met)}</td>`).join('')}</tr>`
     ).join('');
-    $('#screenStatusBox').innerHTML = `
+    const pivotStocks = data.stocks.filter(s => !s.error && s.pivot_points);
+    const pivotRows = pivotStocks.map(s => {
+      const pp = s.pivot_points;
+      return `<tr><td>${s.name}</td><td class="num">${pp.s2}</td><td class="num">${pp.s1}</td><td class="num">${pp.pivot}</td><td class="num">${pp.r1}</td><td class="num">${pp.r2}</td></tr>`;
+    }).join('');
+    const pivotBlock = pivotStocks.length ? `
+      <div class="hint" style="margin-top:14px;margin-bottom:6px">樞紐點參考價位（依最近一個交易日的高低收盤價計算，為下一交易日的參考，不是預測股價會在哪裡止跌止漲，也不是買賣建議）：</div>
+      <div class="tbl-scroll"><table>
+        <thead><tr><th scope="col">股票</th><th scope="col">S2</th><th scope="col">S1</th><th scope="col">樞紐 P</th><th scope="col">R1</th><th scope="col">R2</th></tr></thead>
+        <tbody>${pivotRows}</tbody>
+      </table></div>` : '';
+    $(`#${boxId}`).innerHTML = `
       <div class="tbl-scroll"><table>
         <thead><tr><th scope="col">股票</th>${labels.map(l=>`<th scope="col">${l}</th>`).join('')}</tr></thead>
         <tbody>${rows}</tbody>
       </table></div>
-      <div class="hint" style="margin-top:8px">產生時間：${data.generated_at}。表格依觀察名單固定順序排列，不依符合條件多寡調整順序。</div>`;
+      <div class="hint" style="margin-top:8px">產生時間：${data.generated_at}。表格依觀察名單固定順序排列，不依符合條件多寡調整順序。</div>
+      ${pivotBlock}`;
   }catch(e){
-    $('#screenStatusBox').innerHTML = `<div class="hint">還沒有資料，需先在 GitHub Actions 執行一次「Check momentum screen conditions status」。</div>`;
+    $(`#${boxId}`).innerHTML = `<div class="hint">還沒有資料，需先在 GitHub Actions 執行一次「${workflowName}」。</div>`;
   }
+}
+
+async function loadScreenStatus(){
+  return loadScreenStatusGeneric('screenStatusBox', './data/momentum_screen_status.json', 'Check momentum screen conditions status');
+}
+
+async function loadScreenStatusSecurity(){
+  return loadScreenStatusGeneric('screenStatusSecurityBox', './data/momentum_screen_status_security.json', 'Check momentum screen conditions status (資安股)');
 }
 
 /* ---------- 情境模擬練習 ---------- */
@@ -1844,6 +1874,7 @@ loadBacktest631();
 loadBacktestMomentumScreen();
 loadBacktestMomentumTop50();
 loadScreenStatus();
+loadScreenStatusSecurity();
 loadPriceHistory();
 loadMomentum();
 </script>
