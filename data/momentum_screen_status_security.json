@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04",
+  "generated_at": "2026-12-09",
   "universe_note": "這11檔是公開新聞／券商報導中被歸類為「資安概念股」的公司，整理自多篇不同時間點的報導，不是證交所/櫃買中心的官方分類，也不是推薦買進——名單只代表「市場上這樣稱呼它們」這件事實。",
   "conditions_legend": [
     "股價位於月線（20日均線）之上",
@@ -16,46 +16,46 @@
       "code": "7823",
       "name": "奧義賽博-KY",
       "market": "上市",
-      "last_date": "2026-12-04",
-      "close": 80.8,
+      "last_date": "2026-12-09",
+      "close": 72.5,
       "pivot_points": {
-        "basis_date": "2026-12-04",
-        "basis_high": 80.8,
-        "basis_low": 78.0,
-        "basis_close": 80.8,
-        "pivot": 79.87,
-        "r1": 81.73,
-        "r2": 82.67,
-        "s1": 78.93,
-        "s2": 77.07
+        "basis_date": "2026-12-09",
+        "basis_high": 76.6,
+        "basis_low": 69.3,
+        "basis_close": 72.5,
+        "pivot": 72.8,
+        "r1": 76.3,
+        "r2": 80.1,
+        "s1": 69.0,
+        "s2": 65.5
       },
       "conditions": {
         "above_month_line": {
           "met": true,
-          "close": 80.8,
-          "month_line": 70.9
+          "close": 72.5,
+          "month_line": 70.33
         },
         "return_10d_over_5pct": {
           "met": true,
-          "return_10d_pct": 20.78
+          "return_10d_pct": 11.54
         },
         "amplitude_over_3pct": {
           "met": true,
-          "amplitude_pct": 3.81
+          "amplitude_pct": 10.47
         },
         "volume_5d_high": {
-          "met": true,
-          "volume": 912333.0,
+          "met": false,
+          "volume": 536455.0,
           "max_5d": 912333.0
         },
         "high_5d_high": {
-          "met": true,
-          "high": 80.8,
-          "max_5d": 80.8
+          "met": false,
+          "high": 76.6,
+          "max_5d": 85.6
         },
         "avg_volume_5d_over_1000_lots": {
           "met": false,
-          "avg_volume_5d_lots": 234.1
+          "avg_volume_5d_lots": 525.3
         }
       }
     },
@@ -63,46 +63,46 @@
       "code": "6865",
       "name": "偉康科技",
       "market": "上櫃",
-      "last_date": "2026-12-04",
-      "close": 34.1,
+      "last_date": "2026-12-09",
+      "close": 44.5,
       "pivot_points": {
-        "basis_date": "2026-12-04",
-        "basis_high": 34.1,
-        "basis_low": 34.1,
-        "basis_close": 34.1,
-        "pivot": 34.1,
-        "r1": 34.1,
-        "r2": 34.1,
-        "s1": 34.1,
-        "s2": 34.1
+        "basis_date": "2026-12-09",
+        "basis_high": 45.35,
+        "basis_low": 41.7,
+        "basis_close": 44.5,
+        "pivot": 43.85,
+        "r1": 46.0,
+        "r2": 47.5,
+        "s1": 42.35,
+        "s2": 40.2
       },
       "conditions": {
         "above_month_line": {
           "met": true,
-          "close": 34.1,
-          "month_line": 31.29
+          "close": 44.5,
+          "month_line": 32.85
         },
         "return_10d_over_5pct": {
           "met": true,
-          "return_10d_pct": 14.05
+          "return_10d_pct": 59.21
         },
         "amplitude_over_3pct": {
-          "met": false,
-          "amplitude_pct": 0.0
+          "met": true,
+          "amplitude_pct": 8.85
         },
         "volume_5d_high": {
-          "met": false,
-          "volume": 157000.0,
-          "max_5d": 241000.0
+          "met": true,
+          "volume": 2382000.0,
+          "max_5d": 2382000.0
         },
         "high_5d_high": {
           "met": true,
-          "high": 34.1,
-          "max_5d": 34.1
+          "high": 45.35,
+          "max_5d": 45.35
         },
         "avg_volume_5d_over_1000_lots": {
           "met": false,
-          "avg_volume_5d_lots": 143.6
+          "avg_volume_5d_lots": 769.8
         }
       }
     },
@@ -110,46 +110,46 @@
       "code": "2471",
       "name": "資通",
       "market": "上市",
-      "last_date": "2026-12-04",
-      "close": 87.5,
+      "last_date": "2026-12-09",
+      "close": 74.8,
       "pivot_points": {
-        "basis_date": "2026-12-04",
-        "basis_high": 90.4,
-        "basis_low": 84.0,
-        "basis_close": 87.5,
-        "pivot": 87.3,
-        "r1": 90.6,
-        "r2": 93.7,
-        "s1": 84.2,
-        "s2": 80.9
+        "basis_date": "2026-12-09",
+        "basis_high": 79.9,
+        "basis_low": 72.3,
+        "basis_close": 74.8,
+        "pivot": 75.67,
+        "r1": 79.03,
+        "r2": 83.27,
+        "s1": 71.43,
+        "s2": 68.07
       },
       "conditions": {
         "above_month_line": {
           "met": true,
-          "close": 87.5,
-          "month_line": 66.66
+          "close": 74.8,
+          "month_line": 69.86
         },
         "return_10d_over_5pct": {
           "met": true,
-          "return_10d_pct": 39.33
+          "return_10d_pct": 12.31
         },
         "amplitude_over_3pct": {
           "met": true,
-          "amplitude_pct": 7.79
+          "amplitude_pct": 10.28
         },
         "volume_5d_high": {
           "met": false,
-          "volume": 26373125.0,
-          "max_5d": 26492154.0
+          "volume": 31535564.0,
+          "max_5d": 56623130.0
         },
         "high_5d_high": {
-          "met": true,
-          "high": 90.4,
-          "max_5d": 90.4
+          "met": false,
+          "high": 79.9,
+          "max_5d": 94.3
         },
         "avg_volume_5d_over_1000_lots": {
           "met": true,
-          "avg_volume_5d_lots": 19738.4
+          "avg_volume_5d_lots": 28860.7
         }
       }
     },
@@ -157,46 +157,46 @@
       "code": "6214",
       "name": "精誠",
       "market": "上市",
-      "last_date": "2026-11-30",
-      "close": 176.0,
+      "last_date": "2026-12-09",
+      "close": 179.0,
       "pivot_points": {
-        "basis_date": "2026-11-30",
-        "basis_high": 178.0,
-        "basis_low": 171.5,
-        "basis_close": 176.0,
-        "pivot": 175.17,
-        "r1": 178.83,
-        "r2": 181.67,
-        "s1": 172.33,
-        "s2": 168.67
+        "basis_date": "2026-12-09",
+        "basis_high": 183.0,
+        "basis_low": 178.5,
+        "basis_close": 179.0,
+        "pivot": 180.17,
+        "r1": 181.83,
+        "r2": 184.67,
+        "s1": 177.33,
+        "s2": 175.67
       },
       "conditions": {
         "above_month_line": {
           "met": false,
-          "close": 176.0,
-          "month_line": 179.78
+          "close": 179.0,
+          "month_line": 179.1
         },
         "return_10d_over_5pct": {
           "met": false,
-          "return_10d_pct": -6.13
+          "return_10d_pct": -1.1
         },
         "amplitude_over_3pct": {
-          "met": true,
-          "amplitude_pct": 3.81
+          "met": false,
+          "amplitude_pct": 2.49
         },
         "volume_5d_high": {
           "met": false,
-          "volume": 977571.0,
-          "max_5d": 1258184.0
+          "volume": 410267.0,
+          "max_5d": 4175129.0
         },
         "high_5d_high": {
           "met": false,
-          "high": 178.0,
-          "max_5d": 181.0
+          "high": 183.0,
+          "max_5d": 201.0
         },
         "avg_volume_5d_over_1000_lots": {
-          "met": false,
-          "avg_volume_5d_lots": 701.6
+          "met": true,
+          "avg_volume_5d_lots": 1373.4
         }
       }
     },
@@ -204,46 +204,46 @@
       "code": "7714",
       "name": "創泓科技",
       "market": "上櫃",
-      "last_date": "2026-12-04",
-      "close": 173.0,
+      "last_date": "2026-12-09",
+      "close": 189.0,
       "pivot_points": {
-        "basis_date": "2026-12-04",
-        "basis_high": 173.0,
-        "basis_low": 169.0,
-        "basis_close": 173.0,
-        "pivot": 171.67,
-        "r1": 174.33,
-        "r2": 175.67,
-        "s1": 170.33,
-        "s2": 167.67
+        "basis_date": "2026-12-09",
+        "basis_high": 189.0,
+        "basis_low": 172.0,
+        "basis_close": 189.0,
+        "pivot": 183.33,
+        "r1": 194.67,
+        "r2": 200.33,
+        "s1": 177.67,
+        "s2": 166.33
       },
       "conditions": {
         "above_month_line": {
           "met": true,
-          "close": 173.0,
-          "month_line": 140.25
+          "close": 189.0,
+          "month_line": 145.57
         },
         "return_10d_over_5pct": {
           "met": true,
-          "return_10d_pct": 42.98
+          "return_10d_pct": 47.66
         },
         "amplitude_over_3pct": {
-          "met": false,
-          "amplitude_pct": 2.54
+          "met": true,
+          "amplitude_pct": 9.88
         },
         "volume_5d_high": {
-          "met": true,
-          "volume": 1138000.0,
-          "max_5d": 1138000.0
+          "met": false,
+          "volume": 2715000.0,
+          "max_5d": 3265000.0
         },
         "high_5d_high": {
-          "met": true,
-          "high": 173.0,
-          "max_5d": 173.0
+          "met": false,
+          "high": 189.0,
+          "max_5d": 189.5
         },
         "avg_volume_5d_over_1000_lots": {
-          "met": false,
-          "avg_volume_5d_lots": 336.2
+          "met": true,
+          "avg_volume_5d_lots": 1852.8
         }
       }
     },
@@ -251,46 +251,46 @@
       "code": "2468",
       "name": "華經",
       "market": "上市",
-      "last_date": "2026-12-04",
-      "close": 75.3,
+      "last_date": "2026-12-09",
+      "close": 70.3,
       "pivot_points": {
-        "basis_date": "2026-12-04",
-        "basis_high": 83.2,
-        "basis_low": 73.2,
-        "basis_close": 75.3,
-        "pivot": 77.23,
-        "r1": 81.27,
-        "r2": 87.23,
-        "s1": 71.27,
-        "s2": 67.23
+        "basis_date": "2026-12-09",
+        "basis_high": 74.9,
+        "basis_low": 68.5,
+        "basis_close": 70.3,
+        "pivot": 71.23,
+        "r1": 73.97,
+        "r2": 77.63,
+        "s1": 67.57,
+        "s2": 64.83
       },
       "conditions": {
         "above_month_line": {
           "met": true,
-          "close": 75.3,
-          "month_line": 68.42
+          "close": 70.3,
+          "month_line": 69.09
         },
         "return_10d_over_5pct": {
           "met": true,
-          "return_10d_pct": 8.97
+          "return_10d_pct": 11.94
         },
         "amplitude_over_3pct": {
           "met": true,
-          "amplitude_pct": 13.21
+          "amplitude_pct": 9.4
         },
         "volume_5d_high": {
           "met": false,
-          "volume": 51934127.0,
-          "max_5d": 56670160.0
+          "volume": 47595629.0,
+          "max_5d": 80234865.0
         },
         "high_5d_high": {
-          "met": true,
-          "high": 83.2,
+          "met": false,
+          "high": 74.9,
           "max_5d": 83.2
         },
         "avg_volume_5d_over_1000_lots": {
           "met": true,
-          "avg_volume_5d_lots": 44407.6
+          "avg_volume_5d_lots": 49513.2
         }
       }
     },
@@ -298,46 +298,46 @@
       "code": "6148",
       "name": "驊宏資",
       "market": "上櫃",
-      "last_date": "2026-12-04",
-      "close": 57.6,
+      "last_date": "2026-12-09",
+      "close": 48.4,
       "pivot_points": {
-        "basis_date": "2026-12-04",
-        "basis_high": 57.6,
-        "basis_low": 57.6,
-        "basis_close": 57.6,
-        "pivot": 57.6,
-        "r1": 57.6,
-        "r2": 57.6,
-        "s1": 57.6,
-        "s2": 57.6
+        "basis_date": "2026-12-09",
+        "basis_high": 51.8,
+        "basis_low": 48.1,
+        "basis_close": 48.4,
+        "pivot": 49.43,
+        "r1": 50.77,
+        "r2": 53.13,
+        "s1": 47.07,
+        "s2": 45.73
       },
       "conditions": {
         "above_month_line": {
-          "met": true,
-          "close": 57.6,
-          "month_line": 51.38
+          "met": false,
+          "close": 48.4,
+          "month_line": 51.48
         },
         "return_10d_over_5pct": {
-          "met": true,
-          "return_10d_pct": 9.71
+          "met": false,
+          "return_10d_pct": -1.73
         },
         "amplitude_over_3pct": {
-          "met": false,
-          "amplitude_pct": 0.0
+          "met": true,
+          "amplitude_pct": 7.86
         },
         "volume_5d_high": {
           "met": false,
-          "volume": 4429000.0,
-          "max_5d": 16811000.0
+          "volume": 19019000.0,
+          "max_5d": 24454000.0
         },
         "high_5d_high": {
-          "met": true,
-          "high": 57.6,
-          "max_5d": 57.6
+          "met": false,
+          "high": 51.8,
+          "max_5d": 58.4
         },
         "avg_volume_5d_over_1000_lots": {
           "met": true,
-          "avg_volume_5d_lots": 10452.6
+          "avg_volume_5d_lots": 12669.8
         }
       }
     },
@@ -345,46 +345,46 @@
       "code": "4906",
       "name": "台灣雲端",
       "market": "上市",
-      "last_date": "2026-12-04",
-      "close": 31.9,
+      "last_date": "2026-12-09",
+      "close": 31.45,
       "pivot_points": {
-        "basis_date": "2026-12-04",
-        "basis_high": 34.0,
-        "basis_low": 31.75,
-        "basis_close": 31.9,
-        "pivot": 32.55,
-        "r1": 33.35,
-        "r2": 34.8,
-        "s1": 31.1,
-        "s2": 30.3
+        "basis_date": "2026-12-09",
+        "basis_high": 31.8,
+        "basis_low": 30.55,
+        "basis_close": 31.45,
+        "pivot": 31.27,
+        "r1": 31.98,
+        "r2": 32.52,
+        "s1": 30.73,
+        "s2": 30.02
       },
       "conditions": {
         "above_month_line": {
           "met": true,
-          "close": 31.9,
-          "month_line": 31.44
+          "close": 31.45,
+          "month_line": 30.81
         },
         "return_10d_over_5pct": {
           "met": true,
-          "return_10d_pct": 22.22
+          "return_10d_pct": 14.57
         },
         "amplitude_over_3pct": {
           "met": true,
-          "amplitude_pct": 6.75
+          "amplitude_pct": 4.04
         },
         "volume_5d_high": {
           "met": false,
-          "volume": 4049772.0,
+          "volume": 2528845.0,
           "max_5d": 9912492.0
         },
         "high_5d_high": {
           "met": false,
-          "high": 34.0,
+          "high": 31.8,
           "max_5d": 34.8
         },
         "avg_volume_5d_over_1000_lots": {
           "met": true,
-          "avg_volume_5d_lots": 5058.8
+          "avg_volume_5d_lots": 4277.7
         }
       }
     },
@@ -392,46 +392,46 @@
       "code": "3029",
       "name": "零壹科技",
       "market": "上市",
-      "last_date": "2026-12-04",
-      "close": 151.5,
+      "last_date": "2026-10-30",
+      "close": 124.5,
       "pivot_points": {
-        "basis_date": "2026-12-04",
-        "basis_high": 151.5,
-        "basis_low": 146.0,
-        "basis_close": 151.5,
-        "pivot": 149.67,
-        "r1": 153.33,
-        "r2": 155.17,
-        "s1": 147.83,
-        "s2": 144.17
+        "basis_date": "2026-10-30",
+        "basis_high": 126.0,
+        "basis_low": 121.5,
+        "basis_close": 124.5,
+        "pivot": 124.0,
+        "r1": 126.5,
+        "r2": 128.5,
+        "s1": 122.0,
+        "s2": 119.5
       },
       "conditions": {
         "above_month_line": {
           "met": true,
-          "close": 151.5,
-          "month_line": 123.53
+          "close": 124.5,
+          "month_line": 120.33
         },
         "return_10d_over_5pct": {
-          "met": true,
-          "return_10d_pct": 40.28
+          "met": false,
+          "return_10d_pct": 2.47
         },
         "amplitude_over_3pct": {
           "met": true,
-          "amplitude_pct": 3.99
+          "amplitude_pct": 3.61
         },
         "volume_5d_high": {
-          "met": true,
-          "volume": 15233462.0,
-          "max_5d": 15233462.0
+          "met": false,
+          "volume": 2953820.0,
+          "max_5d": 7263753.0
         },
         "high_5d_high": {
-          "met": true,
-          "high": 151.5,
-          "max_5d": 151.5
+          "met": false,
+          "high": 126.0,
+          "max_5d": 129.5
         },
         "avg_volume_5d_over_1000_lots": {
           "met": true,
-          "avg_volume_5d_lots": 7764.4
+          "avg_volume_5d_lots": 3844.0
         }
       }
     },
@@ -439,46 +439,46 @@
       "code": "7765",
       "name": "中華資安國際",
       "market": "上市",
-      "last_date": "2026-12-04",
-      "close": 405.5,
+      "last_date": "2026-12-09",
+      "close": 392.5,
       "pivot_points": {
-        "basis_date": "2026-12-04",
-        "basis_high": 405.5,
-        "basis_low": 392.0,
-        "basis_close": 405.5,
-        "pivot": 401.0,
-        "r1": 410.0,
-        "r2": 414.5,
-        "s1": 396.5,
-        "s2": 387.5
+        "basis_date": "2026-12-09",
+        "basis_high": 402.5,
+        "basis_low": 371.0,
+        "basis_close": 392.5,
+        "pivot": 388.67,
+        "r1": 406.33,
+        "r2": 420.17,
+        "s1": 374.83,
+        "s2": 357.17
       },
       "conditions": {
         "above_month_line": {
           "met": true,
-          "close": 405.5,
-          "month_line": 292.6
+          "close": 392.5,
+          "month_line": 313.73
         },
         "return_10d_over_5pct": {
           "met": true,
-          "return_10d_pct": 37.69
+          "return_10d_pct": 26.21
         },
         "amplitude_over_3pct": {
           "met": true,
-          "amplitude_pct": 3.66
+          "amplitude_pct": 8.61
         },
         "volume_5d_high": {
           "met": false,
-          "volume": 3982344.0,
-          "max_5d": 5410889.0
+          "volume": 8723620.0,
+          "max_5d": 21769498.0
         },
         "high_5d_high": {
-          "met": true,
-          "high": 405.5,
-          "max_5d": 405.5
+          "met": false,
+          "high": 402.5,
+          "max_5d": 442.5
         },
         "avg_volume_5d_over_1000_lots": {
           "met": true,
-          "avg_volume_5d_lots": 4165.4
+          "avg_volume_5d_lots": 8782.1
         }
       }
     },
@@ -486,46 +486,46 @@
       "code": "6112",
       "name": "邁達特",
       "market": "上市",
-      "last_date": "2026-12-04",
-      "close": 55.3,
+      "last_date": "2026-12-09",
+      "close": 47.35,
       "pivot_points": {
-        "basis_date": "2026-12-04",
-        "basis_high": 56.8,
-        "basis_low": 53.8,
-        "basis_close": 55.3,
-        "pivot": 55.3,
-        "r1": 56.8,
-        "r2": 58.3,
-        "s1": 53.8,
-        "s2": 52.3
+        "basis_date": "2026-12-09",
+        "basis_high": 50.8,
+        "basis_low": 46.9,
+        "basis_close": 47.35,
+        "pivot": 48.35,
+        "r1": 49.8,
+        "r2": 52.25,
+        "s1": 45.9,
+        "s2": 44.45
       },
       "conditions": {
         "above_month_line": {
-          "met": true,
-          "close": 55.3,
-          "month_line": 49.15
+          "met": false,
+          "close": 47.35,
+          "month_line": 48.09
         },
         "return_10d_over_5pct": {
           "met": true,
-          "return_10d_pct": 36.88
+          "return_10d_pct": 6.88
         },
         "amplitude_over_3pct": {
           "met": true,
-          "amplitude_pct": 5.8
+          "amplitude_pct": 8.02
         },
         "volume_5d_high": {
-          "met": true,
-          "volume": 15438907.0,
+          "met": false,
+          "volume": 8028159.0,
           "max_5d": 15438907.0
         },
         "high_5d_high": {
-          "met": true,
-          "high": 56.8,
+          "met": false,
+          "high": 50.8,
           "max_5d": 56.8
         },
         "avg_volume_5d_over_1000_lots": {
           "met": true,
-          "avg_volume_5d_lots": 8984.2
+          "avg_volume_5d_lots": 9794.1
         }
       }
     }
