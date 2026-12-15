@@ -2,22 +2,22 @@
   {
     "code": "00981A",
     "name": "UPAMC Taiwan Growth Active ETF",
-    "close": "19.98",
-    "date": "2026-12-14",
+    "close": "19.30",
+    "date": "2026-12-15",
     "source": "Yahoo.TW"
   },
   {
     "code": "00405A",
     "name": "Fubon Taiwan Glory Active ETF",
-    "close": "6.06",
-    "date": "2026-12-14",
+    "close": "5.86",
+    "date": "2026-12-15",
     "source": "Yahoo.TW"
   },
   {
     "code": "00955",
     "name": "CTBC Japan Commercial and Wholesale Trade ETF",
-    "close": "15.72",
-    "date": "2026-12-14",
+    "close": "15.55",
+    "date": "2026-12-15",
     "source": "Yahoo.TWO"
   }
 ]
