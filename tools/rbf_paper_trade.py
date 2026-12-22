@@ -73,7 +73,7 @@ def connect():
 
     @api.on_bidask_fop_v1()
     def on_bidask(exchange, ba):
-        if not ba.simtrade:
+        if not ba.simtrade and ba.bid_price and ba.ask_price:  # 鎖漲跌停時可能是空列表
             events.put((ba.datetime, {"bid": float(ba.bid_price[0]),
                                       "ask": float(ba.ask_price[0])}))
 
@@ -163,6 +163,22 @@ class Trader:
             writer.writerow(row)
         print("%s %s平倉 @ %.1f  淨損益 %+d  (%s)" % (row[12], p["side"], price, pnl, why))
 
+    def abandon(self, now, why):
+        """收盤前仍拿不到有效報價、無法平倉時，把部位寫進記錄，避免憑空消失不留痕跡。"""
+        p = self.position
+        row = [p["side"], p["entry"], round(p["stop"], 2), round(p["target"], 2), "",
+               "", LOTS, now.strftime("%Y-%m-%d"), p["reason"], "",
+               round(p["entry"] * SHARES * MARGIN_RATE * LOTS),
+               p["time"], now.strftime("%H:%M:%S"), why]
+        self.position = None
+        with open(self.log_file, "a", newline="", encoding="utf-8-sig") as f:
+            writer = csv.writer(f)
+            if f.tell() == 0:
+                writer.writerow(HEADER)
+            writer.writerow(row)
+        print("%s %s未能平倉 (%s)，部位懸空，已記錄於 %s，請自行確認後續" % (
+            row[12], p["side"], why, self.log_file))
+
 
 def losses_today(log_file, today):
     """重新啟動時，沿用當天已經虧損的筆數。"""
@@ -230,6 +246,8 @@ def run(api, info, events):
         price = q["bid"] if trader.position["sign"] == 1 else q["ask"]
         if price > 0:
             trader.close(now_tpe(), price, "程式中止")
+        else:
+            trader.abandon(now_tpe(), "程式中止時仍無報價，無法平倉")
     print("本次 %d 筆，合計 %+d 元，紀錄在 %s" % (
         len(trader.trades), sum(r[5] for r in trader.trades), LOG_FILE))
     return trader
