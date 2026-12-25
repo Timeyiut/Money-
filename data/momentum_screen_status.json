@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24",
+  "generated_at": "2026-12-25",
   "conditions_legend": [
     "股價位於月線（20日均線）之上",
     "10日漲幅大於5%",
@@ -152,46 +152,46 @@
     {
       "code": "3363",
       "name": "上詮",
-      "last_date": "2026-11-30",
-      "close": 286.5,
+      "last_date": "2026-12-24",
+      "close": 218.0,
       "pivot_points": {
-        "basis_date": "2026-11-30",
-        "basis_high": 286.5,
-        "basis_low": 271.0,
-        "basis_close": 286.5,
-        "pivot": 281.33,
-        "r1": 291.67,
-        "r2": 296.83,
-        "s1": 276.17,
-        "s2": 265.83
+        "basis_date": "2026-12-24",
+        "basis_high": 220.0,
+        "basis_low": 208.5,
+        "basis_close": 218.0,
+        "pivot": 215.5,
+        "r1": 222.5,
+        "r2": 227.0,
+        "s1": 211.0,
+        "s2": 204.0
       },
       "conditions": {
         "above_month_line": {
           "met": false,
-          "close": 286.5,
-          "month_line": 332.25
+          "close": 218.0,
+          "month_line": 258.95
         },
         "return_10d_over_5pct": {
           "met": false,
-          "return_10d_pct": -15.49
+          "return_10d_pct": -19.41
         },
         "amplitude_over_3pct": {
           "met": true,
-          "amplitude_pct": 5.95
+          "amplitude_pct": 5.34
         },
         "volume_5d_high": {
-          "met": false,
-          "volume": 984000.0,
-          "max_5d": 1860000.0
+          "met": true,
+          "volume": 2619000.0,
+          "max_5d": 2619000.0
         },
         "high_5d_high": {
-          "met": true,
-          "high": 286.5,
-          "max_5d": 286.5
+          "met": false,
+          "high": 220.0,
+          "max_5d": 254.0
         },
         "avg_volume_5d_over_1000_lots": {
           "met": true,
-          "avg_volume_5d_lots": 1043.2
+          "avg_volume_5d_lots": 2200.4
         }
       }
     },
@@ -336,92 +336,92 @@
     {
       "code": "3587",
       "name": "閎康",
-      "last_date": "2026-11-30",
-      "close": 166.5,
+      "last_date": "2026-12-24",
+      "close": 160.5,
       "pivot_points": {
-        "basis_date": "2026-11-30",
-        "basis_high": 167.5,
-        "basis_low": 163.0,
-        "basis_close": 166.5,
-        "pivot": 165.67,
-        "r1": 168.33,
-        "r2": 170.17,
-        "s1": 163.83,
-        "s2": 161.17
+        "basis_date": "2026-12-24",
+        "basis_high": 163.5,
+        "basis_low": 159.5,
+        "basis_close": 160.5,
+        "pivot": 161.17,
+        "r1": 162.83,
+        "r2": 165.17,
+        "s1": 158.83,
+        "s2": 157.17
       },
       "conditions": {
         "above_month_line": {
           "met": false,
-          "close": 166.5,
-          "month_line": 175.25
+          "close": 160.5,
+          "month_line": 164.88
         },
         "return_10d_over_5pct": {
           "met": false,
-          "return_10d_pct": -5.67
+          "return_10d_pct": -6.96
         },
         "amplitude_over_3pct": {
           "met": false,
-          "amplitude_pct": 2.81
+          "amplitude_pct": 2.48
         },
         "volume_5d_high": {
           "met": false,
-          "volume": 233000.0,
-          "max_5d": 451000.0
+          "volume": 95000.0,
+          "max_5d": 312000.0
         },
         "high_5d_high": {
-          "met": true,
-          "high": 167.5,
-          "max_5d": 167.5
+          "met": false,
+          "high": 163.5,
+          "max_5d": 173.5
         },
         "avg_volume_5d_over_1000_lots": {
           "met": false,
-          "avg_volume_5d_lots": 237.4
+          "avg_volume_5d_lots": 221.2
         }
       }
     },
     {
       "code": "3289",
       "name": "宜特",
-      "last_date": "2026-11-30",
-      "close": 104.5,
+      "last_date": "2026-12-24",
+      "close": 101.5,
       "pivot_points": {
-        "basis_date": "2026-11-30",
-        "basis_high": 105.0,
-        "basis_low": 101.0,
-        "basis_close": 104.5,
-        "pivot": 103.5,
-        "r1": 106.0,
-        "r2": 107.5,
-        "s1": 102.0,
-        "s2": 99.5
+        "basis_date": "2026-12-24",
+        "basis_high": 105.5,
+        "basis_low": 99.8,
+        "basis_close": 101.5,
+        "pivot": 102.27,
+        "r1": 104.73,
+        "r2": 107.97,
+        "s1": 99.03,
+        "s2": 96.57
       },
       "conditions": {
         "above_month_line": {
           "met": false,
-          "close": 104.5,
-          "month_line": 107.18
+          "close": 101.5,
+          "month_line": 102.78
         },
         "return_10d_over_5pct": {
           "met": false,
-          "return_10d_pct": -1.88
+          "return_10d_pct": -8.56
         },
         "amplitude_over_3pct": {
           "met": true,
-          "amplitude_pct": 4.04
+          "amplitude_pct": 5.51
         },
         "volume_5d_high": {
-          "met": false,
-          "volume": 205000.0,
-          "max_5d": 469000.0
+          "met": true,
+          "volume": 384000.0,
+          "max_5d": 384000.0
         },
         "high_5d_high": {
-          "met": true,
-          "high": 105.0,
-          "max_5d": 105.0
+          "met": false,
+          "high": 105.5,
+          "max_5d": 108.5
         },
         "avg_volume_5d_over_1000_lots": {
           "met": false,
-          "avg_volume_5d_lots": 294.6
+          "avg_volume_5d_lots": 307.4
         }
       }
     }
