@@ -1,2 +1,6 @@
 __pycache__/
 *.pyc
+rbf_demo_log.csv
+rbf_paper_log.csv
+tools/rbf_demo_log.csv
+tools/rbf_paper_log.csv
