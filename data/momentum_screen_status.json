@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25",
+  "generated_at": "2027-01-01",
   "conditions_legend": [
     "股價位於月線（20日均線）之上",
     "10日漲幅大於5%",
@@ -14,414 +14,414 @@
     {
       "code": "3105",
       "name": "穩懋",
-      "last_date": "2026-12-24",
-      "close": 537.0,
+      "last_date": "2026-12-31",
+      "close": 562.0,
       "pivot_points": {
-        "basis_date": "2026-12-24",
-        "basis_high": 553.0,
-        "basis_low": 502.0,
-        "basis_close": 537.0,
-        "pivot": 530.67,
-        "r1": 559.33,
-        "r2": 581.67,
-        "s1": 508.33,
-        "s2": 479.67
+        "basis_date": "2026-12-31",
+        "basis_high": 575.0,
+        "basis_low": 548.0,
+        "basis_close": 562.0,
+        "pivot": 561.67,
+        "r1": 575.33,
+        "r2": 588.67,
+        "s1": 548.33,
+        "s2": 534.67
       },
       "conditions": {
         "above_month_line": {
-          "met": false,
-          "close": 537.0,
-          "month_line": 544.4
+          "met": true,
+          "close": 562.0,
+          "month_line": 554.2
         },
         "return_10d_over_5pct": {
-          "met": false,
-          "return_10d_pct": -4.96
+          "met": true,
+          "return_10d_pct": 5.64
         },
         "amplitude_over_3pct": {
           "met": true,
-          "amplitude_pct": 9.85
+          "amplitude_pct": 4.77
         },
         "volume_5d_high": {
           "met": false,
-          "volume": 38866000.0,
-          "max_5d": 71720000.0
+          "volume": 25252000.0,
+          "max_5d": 38866000.0
         },
         "high_5d_high": {
           "met": false,
-          "high": 553.0,
-          "max_5d": 636.0
+          "high": 575.0,
+          "max_5d": 577.0
         },
         "avg_volume_5d_over_1000_lots": {
           "met": true,
-          "avg_volume_5d_lots": 49797.6
+          "avg_volume_5d_lots": 29756.2
         }
       }
     },
     {
       "code": "8021",
       "name": "尖點",
-      "last_date": "2026-12-24",
-      "close": 197.0,
+      "last_date": "2026-12-31",
+      "close": 211.0,
       "pivot_points": {
-        "basis_date": "2026-12-24",
-        "basis_high": 198.5,
-        "basis_low": 186.0,
-        "basis_close": 197.0,
-        "pivot": 193.83,
-        "r1": 201.67,
-        "r2": 206.33,
-        "s1": 189.17,
-        "s2": 181.33
+        "basis_date": "2026-12-31",
+        "basis_high": 212.5,
+        "basis_low": 202.5,
+        "basis_close": 211.0,
+        "pivot": 208.67,
+        "r1": 214.83,
+        "r2": 218.67,
+        "s1": 204.83,
+        "s2": 198.67
       },
       "conditions": {
         "above_month_line": {
           "met": false,
-          "close": 197.0,
-          "month_line": 250.07
+          "close": 211.0,
+          "month_line": 233.85
         },
         "return_10d_over_5pct": {
           "met": false,
-          "return_10d_pct": -25.94
+          "return_10d_pct": -0.71
         },
         "amplitude_over_3pct": {
           "met": true,
-          "amplitude_pct": 6.51
+          "amplitude_pct": 4.77
         },
         "volume_5d_high": {
           "met": false,
-          "volume": 4554665.0,
-          "max_5d": 7524401.0
+          "volume": 3154449.0,
+          "max_5d": 6539232.0
         },
         "high_5d_high": {
-          "met": false,
-          "high": 198.5,
-          "max_5d": 244.5
+          "met": true,
+          "high": 212.5,
+          "max_5d": 212.5
         },
         "avg_volume_5d_over_1000_lots": {
           "met": true,
-          "avg_volume_5d_lots": 6118.0
+          "avg_volume_5d_lots": 4387.2
         }
       }
     },
     {
       "code": "4979",
       "name": "華星光",
-      "last_date": "2026-12-24",
-      "close": 269.0,
+      "last_date": "2026-12-31",
+      "close": 305.0,
       "pivot_points": {
-        "basis_date": "2026-12-24",
-        "basis_high": 280.5,
-        "basis_low": 263.0,
-        "basis_close": 269.0,
-        "pivot": 270.83,
-        "r1": 278.67,
-        "r2": 288.33,
-        "s1": 261.17,
-        "s2": 253.33
+        "basis_date": "2026-12-31",
+        "basis_high": 318.5,
+        "basis_low": 305.0,
+        "basis_close": 305.0,
+        "pivot": 309.5,
+        "r1": 314.0,
+        "r2": 323.0,
+        "s1": 300.5,
+        "s2": 296.0
       },
       "conditions": {
         "above_month_line": {
-          "met": false,
-          "close": 269.0,
-          "month_line": 294.9
+          "met": true,
+          "close": 305.0,
+          "month_line": 294.27
         },
         "return_10d_over_5pct": {
-          "met": false,
-          "return_10d_pct": -18.36
+          "met": true,
+          "return_10d_pct": 26.82
         },
         "amplitude_over_3pct": {
           "met": true,
-          "amplitude_pct": 6.28
+          "amplitude_pct": 4.29
         },
         "volume_5d_high": {
           "met": false,
-          "volume": 11344000.0,
-          "max_5d": 24403000.0
+          "volume": 16749000.0,
+          "max_5d": 21101000.0
         },
         "high_5d_high": {
           "met": false,
-          "high": 280.5,
-          "max_5d": 326.5
+          "high": 318.5,
+          "max_5d": 323.0
         },
         "avg_volume_5d_over_1000_lots": {
           "met": true,
-          "avg_volume_5d_lots": 13402.6
+          "avg_volume_5d_lots": 13324.4
         }
       }
     },
     {
       "code": "3363",
       "name": "上詮",
-      "last_date": "2026-12-24",
-      "close": 218.0,
+      "last_date": "2026-12-31",
+      "close": 251.0,
       "pivot_points": {
-        "basis_date": "2026-12-24",
-        "basis_high": 220.0,
-        "basis_low": 208.5,
-        "basis_close": 218.0,
-        "pivot": 215.5,
-        "r1": 222.5,
-        "r2": 227.0,
-        "s1": 211.0,
-        "s2": 204.0
+        "basis_date": "2026-12-31",
+        "basis_high": 267.5,
+        "basis_low": 251.0,
+        "basis_close": 251.0,
+        "pivot": 256.5,
+        "r1": 262.0,
+        "r2": 273.0,
+        "s1": 245.5,
+        "s2": 240.0
       },
       "conditions": {
         "above_month_line": {
-          "met": false,
-          "close": 218.0,
-          "month_line": 258.95
+          "met": true,
+          "close": 251.0,
+          "month_line": 250.1
         },
         "return_10d_over_5pct": {
-          "met": false,
-          "return_10d_pct": -19.41
+          "met": true,
+          "return_10d_pct": 11.8
         },
         "amplitude_over_3pct": {
           "met": true,
-          "amplitude_pct": 5.34
+          "amplitude_pct": 6.16
         },
         "volume_5d_high": {
           "met": true,
-          "volume": 2619000.0,
-          "max_5d": 2619000.0
+          "volume": 9157000.0,
+          "max_5d": 9157000.0
         },
         "high_5d_high": {
           "met": false,
-          "high": 220.0,
-          "max_5d": 254.0
+          "high": 267.5,
+          "max_5d": 268.0
         },
         "avg_volume_5d_over_1000_lots": {
           "met": true,
-          "avg_volume_5d_lots": 2200.4
+          "avg_volume_5d_lots": 4870.8
         }
       }
     },
     {
       "code": "4977",
       "name": "眾達-KY",
-      "last_date": "2026-12-24",
-      "close": 127.5,
+      "last_date": "2026-12-31",
+      "close": 139.5,
       "pivot_points": {
-        "basis_date": "2026-12-24",
-        "basis_high": 133.5,
-        "basis_low": 126.0,
-        "basis_close": 127.5,
-        "pivot": 129.0,
-        "r1": 132.0,
-        "r2": 136.5,
-        "s1": 124.5,
-        "s2": 121.5
+        "basis_date": "2026-12-31",
+        "basis_high": 144.5,
+        "basis_low": 136.0,
+        "basis_close": 139.5,
+        "pivot": 140.0,
+        "r1": 144.0,
+        "r2": 148.5,
+        "s1": 135.5,
+        "s2": 131.5
       },
       "conditions": {
         "above_month_line": {
-          "met": false,
-          "close": 127.5,
-          "month_line": 130.03
+          "met": true,
+          "close": 139.5,
+          "month_line": 129.62
         },
         "return_10d_over_5pct": {
-          "met": false,
-          "return_10d_pct": -4.14
+          "met": true,
+          "return_10d_pct": 16.25
         },
         "amplitude_over_3pct": {
           "met": true,
-          "amplitude_pct": 5.84
+          "amplitude_pct": 6.12
         },
         "volume_5d_high": {
           "met": false,
-          "volume": 1809195.0,
-          "max_5d": 5048545.0
+          "volume": 4511676.0,
+          "max_5d": 13029537.0
         },
         "high_5d_high": {
           "met": false,
-          "high": 133.5,
-          "max_5d": 142.0
+          "high": 144.5,
+          "max_5d": 148.0
         },
         "avg_volume_5d_over_1000_lots": {
           "met": true,
-          "avg_volume_5d_lots": 3671.2
+          "avg_volume_5d_lots": 5467.4
         }
       }
     },
     {
       "code": "3450",
       "name": "聯鈞",
-      "last_date": "2026-12-24",
-      "close": 248.5,
+      "last_date": "2026-12-31",
+      "close": 287.5,
       "pivot_points": {
-        "basis_date": "2026-12-24",
-        "basis_high": 254.0,
-        "basis_low": 240.0,
-        "basis_close": 248.5,
-        "pivot": 247.5,
-        "r1": 255.0,
-        "r2": 261.5,
-        "s1": 241.0,
-        "s2": 233.5
+        "basis_date": "2026-12-31",
+        "basis_high": 292.5,
+        "basis_low": 268.5,
+        "basis_close": 287.5,
+        "pivot": 282.83,
+        "r1": 297.17,
+        "r2": 306.83,
+        "s1": 273.17,
+        "s2": 258.83
       },
       "conditions": {
         "above_month_line": {
-          "met": false,
-          "close": 248.5,
-          "month_line": 279.18
+          "met": true,
+          "close": 287.5,
+          "month_line": 272.93
         },
         "return_10d_over_5pct": {
-          "met": false,
-          "return_10d_pct": -14.6
+          "met": true,
+          "return_10d_pct": 16.4
         },
         "amplitude_over_3pct": {
           "met": true,
-          "amplitude_pct": 5.63
+          "amplitude_pct": 8.74
         },
         "volume_5d_high": {
           "met": false,
-          "volume": 3440685.0,
-          "max_5d": 10322946.0
+          "volume": 7473065.0,
+          "max_5d": 10469705.0
         },
         "high_5d_high": {
-          "met": false,
-          "high": 254.0,
-          "max_5d": 293.0
+          "met": true,
+          "high": 292.5,
+          "max_5d": 292.5
         },
         "avg_volume_5d_over_1000_lots": {
           "met": true,
-          "avg_volume_5d_lots": 5696.5
+          "avg_volume_5d_lots": 5570.7
         }
       }
     },
     {
       "code": "6451",
       "name": "訊芯-KY",
-      "last_date": "2026-12-24",
-      "close": 182.0,
+      "last_date": "2026-12-31",
+      "close": 197.0,
       "pivot_points": {
-        "basis_date": "2026-12-24",
-        "basis_high": 190.0,
-        "basis_low": 180.0,
-        "basis_close": 182.0,
-        "pivot": 184.0,
-        "r1": 188.0,
-        "r2": 194.0,
-        "s1": 178.0,
-        "s2": 174.0
+        "basis_date": "2026-12-31",
+        "basis_high": 201.5,
+        "basis_low": 192.0,
+        "basis_close": 197.0,
+        "pivot": 196.83,
+        "r1": 201.67,
+        "r2": 206.33,
+        "s1": 192.17,
+        "s2": 187.33
       },
       "conditions": {
         "above_month_line": {
           "met": false,
-          "close": 182.0,
-          "month_line": 211.55
+          "close": 197.0,
+          "month_line": 206.45
         },
         "return_10d_over_5pct": {
           "met": false,
-          "return_10d_pct": -19.82
+          "return_10d_pct": 2.87
         },
         "amplitude_over_3pct": {
           "met": true,
-          "amplitude_pct": 5.41
+          "amplitude_pct": 4.79
         },
         "volume_5d_high": {
           "met": false,
-          "volume": 914795.0,
-          "max_5d": 2181759.0
+          "volume": 798667.0,
+          "max_5d": 2024579.0
         },
         "high_5d_high": {
           "met": false,
-          "high": 190.0,
-          "max_5d": 225.0
+          "high": 201.5,
+          "max_5d": 205.5
         },
         "avg_volume_5d_over_1000_lots": {
           "met": true,
-          "avg_volume_5d_lots": 1388.0
+          "avg_volume_5d_lots": 1124.2
         }
       }
     },
     {
       "code": "3587",
       "name": "閎康",
-      "last_date": "2026-12-24",
-      "close": 160.5,
+      "last_date": "2026-12-31",
+      "close": 163.0,
       "pivot_points": {
-        "basis_date": "2026-12-24",
-        "basis_high": 163.5,
-        "basis_low": 159.5,
-        "basis_close": 160.5,
-        "pivot": 161.17,
-        "r1": 162.83,
-        "r2": 165.17,
-        "s1": 158.83,
-        "s2": 157.17
+        "basis_date": "2026-12-31",
+        "basis_high": 169.0,
+        "basis_low": 162.5,
+        "basis_close": 163.0,
+        "pivot": 164.83,
+        "r1": 167.17,
+        "r2": 171.33,
+        "s1": 160.67,
+        "s2": 158.33
       },
       "conditions": {
         "above_month_line": {
           "met": false,
-          "close": 160.5,
-          "month_line": 164.88
+          "close": 163.0,
+          "month_line": 163.9
         },
         "return_10d_over_5pct": {
           "met": false,
-          "return_10d_pct": -6.96
+          "return_10d_pct": 1.56
         },
         "amplitude_over_3pct": {
-          "met": false,
-          "amplitude_pct": 2.48
+          "met": true,
+          "amplitude_pct": 3.94
         },
         "volume_5d_high": {
-          "met": false,
-          "volume": 95000.0,
-          "max_5d": 312000.0
+          "met": true,
+          "volume": 203000.0,
+          "max_5d": 203000.0
         },
         "high_5d_high": {
-          "met": false,
-          "high": 163.5,
-          "max_5d": 173.5
+          "met": true,
+          "high": 169.0,
+          "max_5d": 169.0
         },
         "avg_volume_5d_over_1000_lots": {
           "met": false,
-          "avg_volume_5d_lots": 221.2
+          "avg_volume_5d_lots": 122.4
         }
       }
     },
     {
       "code": "3289",
       "name": "宜特",
-      "last_date": "2026-12-24",
-      "close": 101.5,
+      "last_date": "2026-12-31",
+      "close": 107.5,
       "pivot_points": {
-        "basis_date": "2026-12-24",
-        "basis_high": 105.5,
-        "basis_low": 99.8,
-        "basis_close": 101.5,
-        "pivot": 102.27,
-        "r1": 104.73,
-        "r2": 107.97,
-        "s1": 99.03,
-        "s2": 96.57
+        "basis_date": "2026-12-31",
+        "basis_high": 108.5,
+        "basis_low": 105.5,
+        "basis_close": 107.5,
+        "pivot": 107.17,
+        "r1": 108.83,
+        "r2": 110.17,
+        "s1": 105.83,
+        "s2": 104.17
       },
       "conditions": {
         "above_month_line": {
-          "met": false,
-          "close": 101.5,
-          "month_line": 102.78
+          "met": true,
+          "close": 107.5,
+          "month_line": 102.8
         },
         "return_10d_over_5pct": {
-          "met": false,
-          "return_10d_pct": -8.56
+          "met": true,
+          "return_10d_pct": 8.48
         },
         "amplitude_over_3pct": {
-          "met": true,
-          "amplitude_pct": 5.51
+          "met": false,
+          "amplitude_pct": 2.82
         },
         "volume_5d_high": {
-          "met": true,
-          "volume": 384000.0,
-          "max_5d": 384000.0
+          "met": false,
+          "volume": 219000.0,
+          "max_5d": 402000.0
         },
         "high_5d_high": {
-          "met": false,
-          "high": 105.5,
+          "met": true,
+          "high": 108.5,
           "max_5d": 108.5
         },
         "avg_volume_5d_over_1000_lots": {
           "met": false,
-          "avg_volume_5d_lots": 307.4
+          "avg_volume_5d_lots": 312.8
         }
       }
     }
